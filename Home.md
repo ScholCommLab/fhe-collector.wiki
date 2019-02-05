@@ -1,5 +1,7 @@
 # Facebook - CED - Agent
 
+Facebook FHE Collector is a Flask Microservice, which should be easy to deploy and run.
+
 **What does it do?**
 
 This tool collects Facebook engagement information for articles published with [PKP's](https://pkp.sfu.ca) Open Journal Systems (see https://pkp.sfu.ca/ojs/) on the level of individual URLs and pushed these observations to [Crossref Event Data](https://www.crossref.org/services/event-data/). 
