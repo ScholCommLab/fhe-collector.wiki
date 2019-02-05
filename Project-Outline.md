@@ -27,5 +27,7 @@
   - django-app stops
   - facebook api breaks/changes
 3. different URI's get mapped onto the same Facebook openGraph object
+4 Identify the landing page of a given DOI.
+  * Altmetrics Paper: "From any given landing page there can be a wide range of URLs (e. g. Abstract Page, full-text page, PDF/download link) that readers arrive at or click before sharing the article on Facebook, which brings us the second set of challenges." (LINK WILL BE PROVIDED LATER)
 
 
