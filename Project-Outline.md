@@ -11,6 +11,10 @@
 
 ## Requirements
 
+### Not Required
+
+* Using Altmetrics API
+
 ## Risk Assessment
 
 1. Data is lost
