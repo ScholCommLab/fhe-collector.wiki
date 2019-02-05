@@ -1,4 +1,15 @@
 
+## Prerequisites
+
+* Facebook openGraph API runs stable 
+* CrossRef API runs stable
+* Data response of Facebook API does not need to be filtered, classified, analyzed or processed in any other higher-level way.
+
+## Limitations
+
+* Facebook API requests limitation
+
+## Requirements
 
 ## Risk Assessment
 
