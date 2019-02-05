@@ -6,6 +6,8 @@ Facebook FHE Collector is a Flask Microservice, which should be easy to deploy a
 
 This tool collects Facebook engagement information for articles published with [PKP's](https://pkp.sfu.ca) Open Journal Systems (see https://pkp.sfu.ca/ojs/) on the level of individual URLs and pushed these observations to [Crossref Event Data](https://www.crossref.org/services/event-data/). 
 
+The app takes a list of DOI's from a CSV-file and creates different kind of URI's from it  both stored in the database. With these URI's a Facebook openGraph API request is been made, where it gets a Facebook openGraph object as a response. Then the relevant metrics get extracted and stored in the database.
+
 **What does it _not_ do?**
 
 - Aggregation of metrics
