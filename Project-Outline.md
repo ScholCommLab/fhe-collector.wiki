@@ -26,6 +26,6 @@
   - server stops
   - django-app stops
   - facebook api breaks/changes
-  - 
+3. different URI's get mapped onto the same Facebook openGraph object
 
 
