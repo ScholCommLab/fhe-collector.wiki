@@ -24,3 +24,4 @@ Crossref also collects _events_ related to DOIs which can be likes, shares, comm
 - To read more about the difference between engagement data collected through the Facebook Graph API and approaches counting engagement on public posts see Enkhbayar & Alperin (2018). PDF available on [arXiv](https://arxiv.org/pdf/1809.01194.pdf).
 - Working document for the integration of Facebook-OJS into CED: ([GDoc](https://docs.google.com/document/d/10gjV8A8UgDOOM52ByTsaAvgzqLZtC2b6c_pnDEzBraI/edit?usp=sharing))
 - Code base for collecting URLs and engagement: https://github.com/ScholCommLab/fhe-plos
+- [Facebook API restrictions](https://newsroom.fb.com/news/2018/04/restricting-data-access/)
