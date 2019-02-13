@@ -1,3 +1,5 @@
+This page explains how we obtain initial data, how we process data internally, and how queries and outputs from Facebook are managed.
+
 ## Data provided by OJS 
 
 The input data are articles that were published with [OJS](https://pkp.sfu.ca/ojs/). Currently, this data is created manually and loaded from time to time. This means that it might take some time until new publications are ingested by the CED Facebook Agent.
