@@ -5,7 +5,7 @@ Import DOI's via a CSV file. One row is one entry and represents one [OJS](https
 * Open CSV file
 * Store DOI's and URL's in database
 
-More about the [CSV file format](https://github.com/ScholCommLab/fhe-collector/wiki/data) and the database model for a [DOI](https://github.com/ScholCommLab/fhe-collector/wiki/data).
+More about the [CSV file format](https://github.com/ScholCommLab/fhe-collector/wiki/data#input-data-csv-file) and the database model for a [DOI](https://github.com/ScholCommLab/fhe-collector/wiki/data#database-model).
 
 ## Create URL's
 
@@ -33,7 +33,7 @@ Thus, we arrive at 7 possible URLs that the app will relate to each article.
 6. Pubmed URL
 7. Pubmed Central URL
 
-Database model for [URL](https://github.com/ScholCommLab/fhe-collector/wiki/data).
+Database model for [URL](https://github.com/ScholCommLab/fhe-collector/wiki/data#database-model).
 
 ## FB openGraph API Request
 
@@ -52,4 +52,4 @@ The scheduler needs to take into account:
 - articles with no engagement data at all should be processed as long as we have the capacities
 - old articles might not need to be updated frequently
 
-More about the [openGraph API data and database model](https://github.com/ScholCommLab/fhe-collector/wiki/data).
+More about the [openGraph API data](https://github.com/ScholCommLab/fhe-collector/wiki/data#facebook-opengraph-api) and [database model](https://github.com/ScholCommLab/fhe-collector/wiki/data#database-model).
