@@ -2,6 +2,8 @@ This page describes the initial data, our database model, and the data send to a
 
 ## Input data (CSV file)
 
+One row is one entry and represents one [OJS](https://pkp.sfu.ca/ojs/) article. Currently, this data is created manually and loaded from time to time. This means that it might take some time until new publications are ingested by the CED Facebook Agent.
+
 CSV file format: 
 * comma seperated
 * quotes
