@@ -18,4 +18,4 @@ CSV file format:
 
 ## Database Model
 
-Please have a look at the file `app/models.py`.
+Please have a look at the file `app/models.py` ([link](https://github.com/ScholCommLab/fhe-collector/blob/master/app/models.py)).
