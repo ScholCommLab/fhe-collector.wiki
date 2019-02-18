@@ -16,8 +16,6 @@ CSV file format:
 
 ## Unpaywall API
 
-
-
 ## Database Model
 
-
+Please have a look at the file `app/models.py`.
