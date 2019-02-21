@@ -10,7 +10,7 @@ CSV file format:
 * with header
 * colums
   * `doi`: DOI of the OJS article (mandatory).
-  * `url`: URL of the OJS article (mandatory)
+  * `url`: URL of the OJS article (optional)
 
 ## Facebook openGraph API
 
