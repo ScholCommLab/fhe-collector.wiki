@@ -14,8 +14,9 @@ Create URls from the DOI entry in the database. All DOI's are treated the same.
 * create and store both unresolved doi.org URL's from each DOI
   * `https://doi.org/{DOI}` (DOI new)
   * `http://dx.doi.org/{DOI}` (DOI old)
-* Retrieve current URL that the DOI points to from CrossRef API. This approach prevents problems with ratelimits, not accepted HEAD requests, and other challenges of resolving URLs
-* HEAD/GET request of `https://doi.org/{DOI}` to CrossRef API. Store result as URL in database. No authentification needed.
+* Retrieve _Resource URL_ and/or _Article Landing Page_ for DOI (see this [great blogpost](https://www.crossref.org/blog/urls-and-dois-a-complicated-relationship/) for more information)
+  * _Resource URL_ from Crossref API (the URL that is stored in the Crossref database). No authentification needed.
+  * HEAD/GET request of `https://doi.org/{DOI}`. This will ideally be the _Article Landing Page_ (the URL that a user would arrive at using a browser). See the previous blog post on Crossref for more details about the challenges of this step.
 * Request [Unpaywall](https://unpaywall.org): Because the [Unpaywall API](https://unpaywall.org/products/api) is easy to use, we also want to check if an Open Access link is available. No authentification needed.
 * Request to [NCBI API](https://www.ncbi.nlm.nih.gov/pmc/tools/id-converter-api/): Send every DOI to the API and maybe getback a PMID (PubMed ID) and/or PMCID (PubMedCentral ID). The NCBI API takes a DOI and creates a lookup in the internal database. No authentification needed. The request gets potentially two URL's back.
   * Create and store `https://www.ncbi.nlm.nih.gov/pubmed/{pubmed_id}/` for each PMID in the database
