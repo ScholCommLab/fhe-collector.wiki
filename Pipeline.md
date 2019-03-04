@@ -1,9 +1,10 @@
 ## Overview
 
 * Import DOIs
+  * Remove duplicates
   * Validate DOIs
   * store DOIs
-  * store OAJ URLs
+  * store OAJ URLs (if not already in the database)
 * create DOI URLs
   * validate DOIs
   * store URLs
