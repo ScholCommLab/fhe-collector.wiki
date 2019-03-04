@@ -1,3 +1,25 @@
+## Overview
+
+* Import DOIs
+  * Validate DOIs
+  * store DOIs
+  * store OAJ URLs
+* create DOI URLs
+  * validate DOIs
+  * store URLs
+* create CrossRef URLs
+  * store URLs
+* create DOI landing page URLs
+  * store URLs
+* create unpaywall URLs
+  * store URLs
+* get NCBI IDs (PMID and PMCID)
+  * store PMID and PMCID
+  * store URLs
+* Facebook openGraph Request
+  * request
+  * store response
+
 ## Import DOI's
 
 Import DOI's via a CSV file. The DOI then later on are used as a basis to derive different URL's which represent an article in the web.
