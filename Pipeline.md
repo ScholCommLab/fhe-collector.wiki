@@ -7,7 +7,7 @@
   * store OAJ URLs (if not already in the database)
 * create DOI URLs
   * new (https)
- * old (dx.doi.org)
+  * old (dx.doi.org)
   * https landing page (redirect)
   * validate DOIs
   * store URLs
@@ -62,7 +62,7 @@ Database model for [URL](https://github.com/ScholCommLab/fhe-collector/wiki/data
 
 ## FB openGraph API Request
 
-Every URL then will be send to the Facebook openGraph API, to get back the metrics for engagement related to the different DOI URL's. This will later on help us to analyze the spread of each article.
+Every URL then will be send to the Facebook openGraph API, to get back the metrics for engagement related to the different DOI URL's. This will later on help us to analyze the spread of each article. Each URL can have multiple FB respones. Not only in practice (due to errors in the FB URL processing heuristics) but also due to the fact that I would say that these FB responses should be treated as immutable objects for each point in time. I.e., a second query after a week simply represents a new response.
 
 Authentification needed. First send request with App-ID and Secret Key to get access token. Then use the access token to make request on the API.
 
@@ -78,3 +78,9 @@ The scheduler needs to take into account:
 - old articles might not need to be updated frequently
 
 More about the [openGraph API data](https://github.com/ScholCommLab/fhe-collector/wiki/data#facebook-opengraph-api) and [database model](https://github.com/ScholCommLab/fhe-collector/wiki/data#database-model).
+
+## CrossRef Event Data API
+
+Each response corresponds to a single CrossRef event that we push (immutable as well).
+
+
