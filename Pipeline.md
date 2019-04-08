@@ -9,7 +9,6 @@
   * new (https)
   * old (dx.doi.org)
   * https landing page (redirect)
-  * validate DOIs
   * store URLs
 * create unpaywall URLs
   * store URLs
