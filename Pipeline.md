@@ -1,10 +1,20 @@
 ## Overview
 
+There are three modes in which the App operates: 
+1. Setup: Sets up the app with it's raw data. Data can also be added later on via an API endpoint.
+2. Pre-Processing: Prepare from the raw data all necessary data for the running data collection.
+3. Running: Collet Facebook OpenGraph data constantly.
+
+**Setup**
+
 * Import DOIs
   * Remove duplicates
   * Validate DOIs
   * store DOIs
   * store OAJ URLs (if not already in the database)
+
+**Pre-Processing**
+
 * create DOI URLs
   * new (https)
   * old (dx.doi.org)
@@ -15,6 +25,9 @@
 * get NCBI IDs (PMID and PMCID)
   * store PMID and PMCID
   * store URLs
+
+**Running**
+
 * Facebook openGraph Request
   * request
   * store response
