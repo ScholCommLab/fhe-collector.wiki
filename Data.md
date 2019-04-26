@@ -2,8 +2,10 @@ This page describes the initial data, our database model, and the data send to a
 
 ## SQLAlchemy ORM
 
+Our assumptions are:
 * DOI - URL: `1 : n`
-* URL - FB openGraph Response: `1 : n`
+* URL - FB Reqeust: `1 : 1`
+* FB Request - FB openGraph Response: `1 : 1`
 * FB openGraph Response - CrossRef Event: `1 : 4`
 
 
