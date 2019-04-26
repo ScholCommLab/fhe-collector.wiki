@@ -13,7 +13,9 @@ Our assumptions are:
 2. Each URL can have multiple FB respones. Not only in practice (due to errors in the FB URL processing heuristics) but also due to the fact that I would say that these FB responses should be treated as immutable objects for each point in time. I.e., a second query after a week simply represents a new response.
 3. Each response corresponds to a single CrossRef event that we push (immutable as well)
 
-## Input data (CSV file)
+## Input data 
+
+### CSV file
 
 One row is one entry and represents one [OJS](https://pkp.sfu.ca/ojs/) article. Currently, this data is created manually and loaded from time to time. This means that it might take some time until new publications are ingested by the CED Facebook Agent.
 
@@ -24,6 +26,46 @@ CSV file format:
 * colums
   * `doi`: DOI of the OJS article (mandatory).
   * `url`: URL of the OJS article (optional)
+  * `date`: Date when ?Published/Collected?
+
+### JSON for API /add_data
+
+Structure:
+```
+[
+  {
+    "doi": DOI,
+    "url": URL,
+    "date": YYYY-MM-DD
+  },
+  {
+    .
+    .
+    .
+  }
+]
+```
+
+Example:
+```
+[
+  {
+    "doi": "10.22230/src.2010v1n2a25",
+    "url": "http://src-online.ca/index.php/src/article/view/25",
+    "date": "2010-06-14"
+  },
+  {
+    "doi": "10.22230/src.2012v3n2a79",
+    "url": "http://src-online.ca/index.php/src/article/view/79",
+    "date": "2012-09-04"
+  },
+  {
+    "doi": "10.22230/src.2014v5n1a139",
+    "url": "http://src-online.ca/index.php/src/article/view/139",
+    "date": "2013-12-20"
+  }
+]
+```
 
 ## Facebook openGraph API
 
