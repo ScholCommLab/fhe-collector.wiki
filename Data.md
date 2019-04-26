@@ -15,6 +15,13 @@ Our assumptions are:
 
 ## Input data 
 
+Content is for both the same:
+* `doi`: DOI of the OJS article (mandatory).
+* `url`: URL of the OJS article (optional)
+* `url_type`: URL type, when url is passed (e. g. 'ojs', 'doi_new', 'doi_old', 'doi_new_landingpage',
+                'unpaywall', 'pubmed', 'pubmedcentral') (optional)
+* `date`: Date when ?Published/Collected? (?optional?)
+
 ### CSV file
 
 One row is one entry and represents one [OJS](https://pkp.sfu.ca/ojs/) article. Currently, this data is created manually and loaded from time to time. This means that it might take some time until new publications are ingested by the CED Facebook Agent.
@@ -23,12 +30,11 @@ CSV file format:
 * comma seperated
 * quotes
 * with header
-* colums
-  * `doi`: DOI of the OJS article (mandatory).
-  * `url`: URL of the OJS article (optional)
-  * `date`: Date when ?Published/Collected?
+* columns: see content above
 
 ### JSON for API /add_data
+
+Valid JSON, content is as documented above. 
 
 Structure:
 ```
@@ -36,6 +42,7 @@ Structure:
   {
     "doi": DOI,
     "url": URL,
+    "url_type": URLTYPE,
     "date": YYYY-MM-DD
   },
   {
@@ -52,16 +59,19 @@ Example:
   {
     "doi": "10.22230/src.2010v1n2a25",
     "url": "http://src-online.ca/index.php/src/article/view/25",
+    "url_type": "OJS",
     "date": "2010-06-14"
   },
   {
     "doi": "10.22230/src.2012v3n2a79",
     "url": "http://src-online.ca/index.php/src/article/view/79",
+    "url_type": "OJS",
     "date": "2012-09-04"
   },
   {
     "doi": "10.22230/src.2014v5n1a139",
     "url": "http://src-online.ca/index.php/src/article/view/139",
+    "url_type": "OJS",
     "date": "2013-12-20"
   }
 ]
