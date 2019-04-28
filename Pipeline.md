@@ -65,7 +65,7 @@ Thus, we arrive at 7 possible URLs that the app will relate to each article.
 
 ## FB openGraph API Request
 
-Every URL then will be send to the Facebook openGraph API, to get back the metrics for engagement related to the different DOI URL's. This will later on help us to analyze the spread of each article. Each URL can have multiple FB respones. Not only in practice (due to errors in the FB URL processing heuristics) but also due to the fact that I would say that these FB responses should be treated as immutable objects for each point in time. I.e., a second query after a week simply represents a new response.
+Every URL then will be send to the Facebook openGraph API, to get back the metrics for engagement related to the different DOI URL's. This will later on help us to analyze the spread of each article. Each URL can have multiple FB respones. Not only in practice (due to errors in the FB URL processing heuristics) but also due to the fact that in our case these FB responses should be treated as immutable objects for each point in time. I.e., a second query after a week simply represents a new response.
 
 Authentification needed: First send request with App-ID and Secret Key to get access token. Then use the access token to make request on the API.
 
@@ -79,6 +79,7 @@ The scheduler needs to take into account:
    - eventually the update frequency should reduce with the age of the publication
 - articles with no engagement data at all should be processed as long as we have the capacities
 - old articles might not need to be updated frequently
+- The total number of calls your app can make per hour is 200 times the number of users.
 
 **Resources**
 
