@@ -82,8 +82,8 @@ The scheduler needs to take into account:
 
 **Resources**
 
-* [Using Graph API](https://developers.facebook.com/docs/graph-api/using-graph-api/)
-* Request [URL /?id={url}](https://developers.facebook.com/docs/graph-api/reference/v3.2/url)
+* [Facebook Graph API](https://facebook-sdk.readthedocs.io/en/latest/api.html)
+  * Request [URL /?id={url}](https://developers.facebook.com/docs/graph-api/reference/v3.2/url)
 * Python module: [facebook-sdk](https://facebook-sdk.readthedocs.io/) ([API Reference](https://facebook-sdk.readthedocs.io/en/latest/api.html))
 
 ## CrossRef Event Data API
