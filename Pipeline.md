@@ -80,8 +80,6 @@ The scheduler needs to take into account:
 - articles with no engagement data at all should be processed as long as we have the capacities
 - old articles might not need to be updated frequently
 
-More about the [openGraph API data](https://github.com/ScholCommLab/fhe-collector/wiki/data#facebook-opengraph-api) and [database model](https://github.com/ScholCommLab/fhe-collector/wiki/data#database-model).
-
 ## CrossRef Event Data API
 
 Each response corresponds to a single CrossRef event that we push (immutable as well).
