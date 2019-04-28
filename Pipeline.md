@@ -80,6 +80,11 @@ The scheduler needs to take into account:
 - articles with no engagement data at all should be processed as long as we have the capacities
 - old articles might not need to be updated frequently
 
+**Resources**
+
+* [Using Graph API](https://developers.facebook.com/docs/graph-api/using-graph-api/)
+* Request [URL /?id={url}](https://developers.facebook.com/docs/graph-api/reference/v3.2/url)
+
 ## CrossRef Event Data API
 
 Each response corresponds to a single CrossRef event that we push (immutable as well).
