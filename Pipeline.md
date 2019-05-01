@@ -85,11 +85,11 @@ The scheduler needs to take into account:
 
 * [Facebook Graph API](https://facebook-sdk.readthedocs.io/en/latest/api.html)
   * Request [URL /?id={url}](https://developers.facebook.com/docs/graph-api/reference/v3.2/url)
+  * [Graph API restrictions](https://newsroom.fb.com/news/2018/04/restricting-data-access/)
   * [Rate limiting](https://developers.facebook.com/docs/graph-api/advanced/rate-limiting/)
   * [Debug](https://developers.facebook.com/tools/debug/)
-  * [Graph API restrictions](https://newsroom.fb.com/news/2018/04/restricting-data-access/)
+  * [Explorer](https://developers.facebook.com/tools/explorer/)
 * Python module: [facebook-sdk](https://facebook-sdk.readthedocs.io/) ([API Reference](https://facebook-sdk.readthedocs.io/en/latest/api.html))
-
 
 ## CrossRef Event Data API
 
