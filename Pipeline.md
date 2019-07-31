@@ -31,6 +31,11 @@ There are three modes in which the App operates:
 * Facebook openGraph Request
   * request
   * store response
+* add new dois
+  * create DOI URLs
+  * create unpaywall URLs
+  * get NCBI IDs (PMID and PMCID)
+* Backup
 
 ## Import DOI's
 
