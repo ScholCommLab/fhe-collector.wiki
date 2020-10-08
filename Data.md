@@ -12,7 +12,7 @@ More details can be found in the code documentation of [models.py](https://githu
 
 ## Input data 
 
-Content is for both the same:
+Content is for both, csv or json file, the same:
 * `doi`: DOI of the OJS article (mandatory).
 * `url`: URL of the OJS article (optional)
 * `url_type`: URL type, when url is passed (e. g. 'ojs', 'doi_new', 'doi_old', 'doi_new_landingpage',
