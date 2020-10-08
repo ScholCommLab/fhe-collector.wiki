@@ -5,7 +5,7 @@ There are three modes in which the App operates:
 2. Pre-Processing: Prepare from the raw data all necessary data for the running data collection.
 3. Running: Collet Facebook OpenGraph data constantly.
 
-**Setup**
+**Init**
 
 * Import DOIs
   * Remove duplicates
@@ -13,7 +13,7 @@ There are three modes in which the App operates:
   * store DOIs
   * store OAJ URLs (if not already in the database)
 
-**Pre-Processing**
+**Preprocessing**
 
 * create DOI URLs
   * new (https)
@@ -26,7 +26,7 @@ There are three modes in which the App operates:
   * store PMID and PMCID
   * store URLs
 
-**Running**
+**Operation**
 
 * Facebook openGraph Request
   * request
@@ -35,13 +35,20 @@ There are three modes in which the App operates:
   * create DOI URLs
   * create unpaywall URLs
   * get NCBI IDs (PMID and PMCID)
-* Backup
+* Priorisierung
+* Scheduling
+
+**Backup & Restore**
+
+* Backup table
+* Restore table
+* Delete table
 
 ## Import DOI's
 
-Import DOI's via a CSV file or an API endpoint. The DOI then later on is used as a basis to derive different URL's which represent an article in the web.
+Import DOI's via a CSV file or an API endpoint. The DOI then is later used as a basis to derive different URL's which represent an article in the web.
 
-* Open [CSV file](https://github.com/ScholCommLab/fhe-collector/wiki/data#input-data-csv-file) or get data from API
+* Open [CSV file](https://github.com/ScholCommLab/fhe-collector/wiki/data#input-data-csv-file) or get JSON data via API endpoint `add_data/`.
 * Validate DOI's via a regular expression
 * Store DOI's and URL's in database
 
@@ -74,7 +81,9 @@ Every URL then will be send to the Facebook openGraph API, to get back the metri
 
 Authentification needed: First send request with App-ID and Secret Key to get access token. Then use the access token to make request on the API.
 
-**Scheduling**
+## Scheduling
+
+**Requests**
 
 Due to Facebook's API limits it is not feasible to keep all URL variations up-to-date for all articles within the database. A scheduler will prioritize certain articles over others and attempt to provide the most useful snapshot for relevant articles.
 
@@ -86,7 +95,11 @@ The scheduler needs to take into account:
 - old articles might not need to be updated frequently
 - The total number of calls your app can make per hour is 200 times the number of users.
 
-**Resources**
+**Priorization**
+
+## Backup & Restore
+
+## Resources
 
 * [Facebook Graph API](https://facebook-sdk.readthedocs.io/en/latest/api.html)
   * Request [URL /?id={url}](https://developers.facebook.com/docs/graph-api/reference/v3.2/url)
