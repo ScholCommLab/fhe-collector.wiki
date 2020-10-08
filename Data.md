@@ -3,10 +3,10 @@ This page describes the initial data, our database model, and the data send to a
 ## SQLAlchemy ORM
 
 Our assumptions are:
-* DOI - URL = `1 : n`: Each DOI is related to multiple URLs.
-* URL - FB Request = `1 : n`: From each URL, several Facebook Requests are made over time.
-* FB Request - FB openGraph Response = `1 : 1`: Each FB Request can have multiple FB respones, but for the ease of it, we assume there is only one.
-* FB openGraph Response - CrossRef Event = `1 : 4`: Each response corresponds to a single CrossRef event that we push (immutable as well)
+* DOI : URL = `1 : n`: Each DOI is related to multiple URLs.
+* URL : FB Request = `1 : n`: From each URL, several Facebook Requests are made over time.
+* FB Request : FB openGraph Response = `1 : 1`: Each FB Request can have multiple FB respones, but for the ease of it, we assume there is only one.
+* FB openGraph Response : CrossRef Event = `1 : 4`: Each response corresponds to a single CrossRef event that we push (immutable as well)
 
 More details can be found in the code documentation of [models.py](https://github.com/ScholCommLab/fhe-collector/blob/master/app/models.py).
 
