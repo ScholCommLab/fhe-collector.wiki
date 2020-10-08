@@ -35,7 +35,7 @@ CSV file format:
 * with header
 * columns: see content above
 
-### JSON for API /add_data
+### JSON for API add_data/
 
 Valid JSON, content is as documented above. 
 
