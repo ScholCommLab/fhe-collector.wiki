@@ -8,7 +8,7 @@ There are three modes in which the App operates:
 **Preprocessing**
 
 * Import DOIs
-  * Remove duplicates
+  * Remove duplicates: DOIs and URLs
   * Validate DOIs
   * store DOIs
   * store OAJ URLs (if not already in the database)
