@@ -1,20 +1,17 @@
 ## Overview
 
 There are three modes in which the App operates: 
-1. Setup: Sets up the app with it's raw data. Data can also be added later on via an API endpoint.
-2. Pre-Processing: Prepare from the raw data all necessary data for the running data collection.
-3. Running: Collet Facebook OpenGraph data constantly.
+1. Pre-Processing: Prepare the data for data collection.
+2. Operating: Constantly collect Facebook OpenGraph data.
+3. Backup & Restore: Export tables to CSV and import CSV to tables.
 
-**Init**
+**Preprocessing**
 
 * Import DOIs
   * Remove duplicates
   * Validate DOIs
   * store DOIs
   * store OAJ URLs (if not already in the database)
-
-**Preprocessing**
-
 * create DOI URLs
   * new (https)
   * old (dx.doi.org)
