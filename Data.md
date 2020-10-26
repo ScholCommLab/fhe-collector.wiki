@@ -3,16 +3,18 @@ This page describes the initial data, our database model, and the data send to a
 ## Database Tables
 
 Tables (see `models.py`):
-* Dois
-* Urls
-* Requests
-* FBRequests
+* Import (`imports`)
+* Dois (`dois`)
+* Urls (`urls`)
+* Requests (`requests`)
+* FBRequests (`fbrequests`)
 
 Our assumptions are:
-* Doi : Url = `1 : n`: Each DOI is related to multiple URLs.
-* Url : FB Request = `1 : n`: From each URL, several Facebook Requests are made over time.
-* FB Request : FB openGraph Response = `1 : 1`: Each FB Request can have multiple FB respones, but for the ease of it, we assume there is only one.
-* FB openGraph Response : CrossRef Event = `1 : 4`: Each response corresponds to a single CrossRef event that we push (immutable as well)
+* Import : Doi = 1 : n: Each import is related to multiple DOIs.
+* Doi : Url = 1 : n: Each DOI is related to multiple URLs.
+* Url : FB Request = 1 : n: From each URL, several Facebook Requests are made over time.
+* FB Request : FB openGraph Response = 1 : 1: Each FB Request can have multiple FB respones, but for the ease of it, we assume there is only one.
+* FB openGraph Response : CrossRef Event = 1 : 4: Each response corresponds to a single CrossRef event that we push (immutable as well)
 
 More details can be found in the code documentation of [models.py](https://github.com/ScholCommLab/fhe-collector/blob/master/app/models.py).
 
